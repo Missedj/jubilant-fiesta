@@ -1,0 +1,405 @@
+2025-09-10 14:19:14,992 - __main__ - INFO - 🚀 Enhanced Scraper Bot готов
+2025-09-10 14:19:15,036 - __main__ - INFO - 🚀 Enhanced Scraper Bot запущен!
+2025-09-10 14:19:15,391 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getMe "HTTP/1.1 200 OK"
+2025-09-10 14:19:15,506 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/deleteWebhook "HTTP/1.1 200 OK"
+2025-09-10 14:19:15,507 - telegram.ext.Application - INFO - Application started
+2025-09-10 14:19:20,266 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:19:20,508 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:19:27,679 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:19:28,047 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:19:28,048 - __main__ - INFO - 🔍 Сканирование: https://t.me/s/vlad_truck
+2025-09-10 14:19:28,702 - __main__ - INFO - 📄 HTML элементов найдено: 12
+2025-09-10 14:19:28,707 - __main__ - INFO - 📝 Найдено постов: 4
+2025-09-10 14:19:28,708 - __main__ - INFO - 🔍 Сканирование: https://t.me/s/vladivostok_auto
+2025-09-10 14:19:29,186 - __main__ - INFO - 📄 HTML элементов найдено: 0
+2025-09-10 14:19:29,186 - __main__ - INFO - 📝 Найдено постов: 0
+2025-09-10 14:19:29,186 - __main__ - INFO - 🔍 Сканирование: https://t.me/s/auto_korea_vl
+2025-09-10 14:19:29,659 - __main__ - INFO - 📄 HTML элементов найдено: 0
+2025-09-10 14:19:29,659 - __main__ - INFO - 📝 Найдено постов: 0
+2025-09-10 14:19:29,828 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:19:37,795 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:19:39,539 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:19:40,042 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:19:40,398 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:19:49,662 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:19:52,414 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:19:52,766 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:19:57,025 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:19:57,153 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:20:00,098 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:00,222 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:20:06,893 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:07,240 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:20:11,738 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:11,860 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 400 Bad Request"
+2025-09-10 14:20:11,860 - telegram.ext.Application - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 1234, in process_update
+    await coroutine
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/main.py", line 449, in best_command
+    await update.message.reply_text(result, reply_markup=reply_markup, parse_mode='Markdown')
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_message.py", line 1094, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_extbot.py", line 2624, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 846, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_extbot.py", line 522, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 703, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/request/_baserequest.py", line 379, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Can't parse entities: can't find end of the entity starting at byte offset 819
+2025-09-10 14:20:21,854 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:31,974 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:35,168 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:35,515 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 400 Bad Request"
+2025-09-10 14:20:35,515 - telegram.ext.Application - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 1234, in process_update
+    await coroutine
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/main.py", line 449, in best_command
+    await update.message.reply_text(result, reply_markup=reply_markup, parse_mode='Markdown')
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_message.py", line 1094, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_extbot.py", line 2624, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 846, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_extbot.py", line 522, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 703, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/request/_baserequest.py", line 379, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Can't parse entities: can't find end of the entity starting at byte offset 819
+2025-09-10 14:20:41,707 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:42,073 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:20:44,393 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:45,441 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:45,645 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:45,809 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:20:50,295 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:50,448 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:20:52,464 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:52,617 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:20:52,618 - __main__ - INFO - 🔍 Сканирование: https://t.me/s/vlad_truck
+2025-09-10 14:20:53,225 - __main__ - INFO - 📄 HTML элементов найдено: 12
+2025-09-10 14:20:53,230 - __main__ - INFO - 📝 Найдено постов: 4
+2025-09-10 14:20:53,231 - __main__ - INFO - 🔍 Сканирование: https://t.me/s/vladivostok_auto
+2025-09-10 14:20:53,690 - __main__ - INFO - 📄 HTML элементов найдено: 0
+2025-09-10 14:20:53,690 - __main__ - INFO - 📝 Найдено постов: 0
+2025-09-10 14:20:53,690 - __main__ - INFO - 🔍 Сканирование: https://t.me/s/auto_korea_vl
+2025-09-10 14:20:54,160 - __main__ - INFO - 📄 HTML элементов найдено: 0
+2025-09-10 14:20:54,160 - __main__ - INFO - 📝 Найдено постов: 0
+2025-09-10 14:20:54,332 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:20:58,907 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:20:59,111 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:20:59,225 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 400 Bad Request"
+2025-09-10 14:20:59,225 - telegram.ext.Application - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_application.py", line 1234, in process_update
+    await coroutine
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/main.py", line 503, in handle_callback
+    await self._show_post_detail(query, post_id)
+  File "/home/fopik/telegram-scraper-bot/main.py", line 537, in _show_post_detail
+    await query.edit_message_text(detail, reply_markup=reply_markup, parse_mode='Markdown')
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_callbackquery.py", line 241, in edit_message_text
+    return await self.message.edit_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_message.py", line 2536, in edit_text
+    return await self.get_bot().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_extbot.py", line 1473, in edit_message_text
+    return await super().edit_message_text(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 3288, in edit_message_text
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_extbot.py", line 522, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 703, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/fopik/telegram-scraper-bot/venv/lib/python3.12/site-packages/telegram/request/_baserequest.py", line 379, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Can't parse entities: can't find end of the entity starting at byte offset 1220
+2025-09-10 14:21:09,023 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:21:19,140 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:21:29,261 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:21:39,376 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:21:49,491 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:21:54,114 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:21:54,526 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:21:54,686 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:21:55,943 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:21:56,086 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:22:06,060 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:22:16,178 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:22:26,294 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:22:36,414 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:22:46,529 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:22:56,647 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:23:06,762 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:23:16,878 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:23:26,994 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:23:37,110 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:23:47,225 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:23:57,343 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:24:07,463 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:24:17,578 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:24:27,696 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:24:37,815 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:25:27,384 - __main__ - INFO - 🚀 Fixed Scraper Bot готов к работе
+2025-09-10 14:25:27,427 - __main__ - INFO - 🚀 Fixed Scraper Bot запущен и готов к работе!
+2025-09-10 14:25:27,774 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getMe "HTTP/1.1 200 OK"
+2025-09-10 14:25:27,888 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/deleteWebhook "HTTP/1.1 200 OK"
+2025-09-10 14:25:27,889 - telegram.ext.Application - INFO - Application started
+2025-09-10 14:25:34,870 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:25:35,238 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:25:41,168 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:25:41,567 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:25:41,699 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:25:41,700 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/vladtruck
+2025-09-10 14:25:42,198 - __main__ - INFO - 📄 Получено HTML: 10812 символов
+2025-09-10 14:25:42,203 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:42,203 - __main__ - INFO - 📋 Всего найдено элементов: 3
+2025-09-10 14:25:42,206 - __main__ - INFO - ✅ URL https://t.me/s/vladtruck дал 2 постов
+2025-09-10 14:25:44,424 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:25:44,424 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/autopostavka
+2025-09-10 14:25:44,886 - __main__ - INFO - 📄 Получено HTML: 9619 символов
+2025-09-10 14:25:44,890 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:44,890 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:25:44,890 - __main__ - WARNING - ⚠️ URL https://t.me/s/autopostavka не дал постов
+2025-09-10 14:25:44,890 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/autopostavka
+2025-09-10 14:25:45,007 - __main__ - INFO - 📄 Получено HTML: 9619 символов
+2025-09-10 14:25:45,011 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:45,011 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:25:45,011 - __main__ - WARNING - ⚠️ URL https://t.me/autopostavka не дал постов
+2025-09-10 14:25:45,012 - __main__ - INFO - 🔍 Пробуем URL: https://web.telegram.org/k/#autopostavka
+2025-09-10 14:25:45,356 - __main__ - INFO - 📄 Получено HTML: 15320 символов
+2025-09-10 14:25:45,363 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:45,363 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:25:45,363 - __main__ - WARNING - ⚠️ URL https://web.telegram.org/k/#autopostavka не дал постов
+2025-09-10 14:25:47,511 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:25:47,512 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/dromru
+2025-09-10 14:25:48,138 - __main__ - INFO - 📄 Получено HTML: 80347 символов
+2025-09-10 14:25:48,168 - __main__ - INFO - 🎯 Селектор 'div.tgme_widget_message' нашел: 8 элементов
+2025-09-10 14:25:48,170 - __main__ - INFO - 🎯 Селектор 'div.tgme_widget_message_wrap' нашел: 8 элементов
+2025-09-10 14:25:48,172 - __main__ - INFO - 🎯 Селектор 'div.js-widget_message' нашел: 8 элементов
+2025-09-10 14:25:48,173 - __main__ - INFO - 🎯 Селектор 'div.tgme_widget_message_bubble' нашел: 8 элементов
+2025-09-10 14:25:48,175 - __main__ - INFO - 🎯 Селектор 'div[data-post]' нашел: 8 элементов
+2025-09-10 14:25:48,183 - __main__ - INFO - 🎯 Селектор '[class*="message"]' нашел: 204 элементов
+2025-09-10 14:25:48,186 - __main__ - INFO - 📋 Всего найдено элементов: 244
+2025-09-10 14:25:48,264 - __main__ - INFO - ✅ URL https://t.me/s/dromru дал 10 постов
+2025-09-10 14:25:50,404 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:25:50,405 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/avito_auto
+2025-09-10 14:25:50,863 - __main__ - INFO - 📄 Получено HTML: 9591 символов
+2025-09-10 14:25:50,867 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:50,867 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:25:50,867 - __main__ - WARNING - ⚠️ URL https://t.me/s/avito_auto не дал постов
+2025-09-10 14:25:50,867 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/avito_auto
+2025-09-10 14:25:50,987 - __main__ - INFO - 📄 Получено HTML: 9590 символов
+2025-09-10 14:25:50,991 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:50,991 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:25:50,991 - __main__ - WARNING - ⚠️ URL https://t.me/avito_auto не дал постов
+2025-09-10 14:25:50,991 - __main__ - INFO - 🔍 Пробуем URL: https://web.telegram.org/k/#avito_auto
+2025-09-10 14:25:51,283 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:25:51,330 - __main__ - INFO - 📄 Получено HTML: 15320 символов
+2025-09-10 14:25:51,337 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:51,337 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:25:51,337 - __main__ - WARNING - ⚠️ URL https://web.telegram.org/k/#avito_auto не дал постов
+2025-09-10 14:25:53,581 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:25:53,582 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/carsale_ru
+2025-09-10 14:25:54,045 - __main__ - INFO - 📄 Получено HTML: 9594 символов
+2025-09-10 14:25:54,049 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:54,050 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:25:54,050 - __main__ - WARNING - ⚠️ URL https://t.me/s/carsale_ru не дал постов
+2025-09-10 14:25:54,050 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/carsale_ru
+2025-09-10 14:25:54,167 - __main__ - INFO - 📄 Получено HTML: 9594 символов
+2025-09-10 14:25:54,171 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:54,171 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:25:54,171 - __main__ - WARNING - ⚠️ URL https://t.me/carsale_ru не дал постов
+2025-09-10 14:25:54,171 - __main__ - INFO - 🔍 Пробуем URL: https://web.telegram.org/k/#carsale_ru
+2025-09-10 14:25:54,513 - __main__ - INFO - 📄 Получено HTML: 15320 символов
+2025-09-10 14:25:54,519 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:25:54,520 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:25:54,520 - __main__ - WARNING - ⚠️ URL https://web.telegram.org/k/#carsale_ru не дал постов
+2025-09-10 14:25:56,758 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:26:01,397 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:26:11,511 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:26:13,689 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:26:14,073 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:26:14,243 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:26:16,423 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:26:16,605 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:26:19,225 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:26:19,452 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:26:29,340 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:26:39,454 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:26:49,568 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:26:59,683 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:27:09,798 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:27:19,912 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:27:30,026 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:27:40,141 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:27:50,255 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:00,369 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:09,439 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:09,814 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:28:09,949 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:28:09,949 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/vladtruck
+2025-09-10 14:28:10,422 - __main__ - INFO - 📄 Получено HTML: 10812 символов
+2025-09-10 14:28:10,426 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:10,426 - __main__ - INFO - 📋 Всего найдено элементов: 3
+2025-09-10 14:28:10,428 - __main__ - INFO - ✅ URL https://t.me/s/vladtruck дал 2 постов
+2025-09-10 14:28:12,624 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:28:12,625 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/autopostavka
+2025-09-10 14:28:13,085 - __main__ - INFO - 📄 Получено HTML: 9621 символов
+2025-09-10 14:28:13,089 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:13,089 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:28:13,089 - __main__ - WARNING - ⚠️ URL https://t.me/s/autopostavka не дал постов
+2025-09-10 14:28:13,090 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/autopostavka
+2025-09-10 14:28:13,205 - __main__ - INFO - 📄 Получено HTML: 9621 символов
+2025-09-10 14:28:13,209 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:13,209 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:28:13,210 - __main__ - WARNING - ⚠️ URL https://t.me/autopostavka не дал постов
+2025-09-10 14:28:13,210 - __main__ - INFO - 🔍 Пробуем URL: https://web.telegram.org/k/#autopostavka
+2025-09-10 14:28:13,554 - __main__ - INFO - 📄 Получено HTML: 15320 символов
+2025-09-10 14:28:13,560 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:13,561 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:28:13,561 - __main__ - WARNING - ⚠️ URL https://web.telegram.org/k/#autopostavka не дал постов
+2025-09-10 14:28:15,841 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:28:15,841 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/dromru
+2025-09-10 14:28:16,464 - __main__ - INFO - 📄 Получено HTML: 80485 символов
+2025-09-10 14:28:16,481 - __main__ - INFO - 🎯 Селектор 'div.tgme_widget_message' нашел: 8 элементов
+2025-09-10 14:28:16,482 - __main__ - INFO - 🎯 Селектор 'div.tgme_widget_message_wrap' нашел: 8 элементов
+2025-09-10 14:28:16,484 - __main__ - INFO - 🎯 Селектор 'div.js-widget_message' нашел: 8 элементов
+2025-09-10 14:28:16,485 - __main__ - INFO - 🎯 Селектор 'div.tgme_widget_message_bubble' нашел: 8 элементов
+2025-09-10 14:28:16,487 - __main__ - INFO - 🎯 Селектор 'div[data-post]' нашел: 8 элементов
+2025-09-10 14:28:16,495 - __main__ - INFO - 🎯 Селектор '[class*="message"]' нашел: 204 элементов
+2025-09-10 14:28:16,498 - __main__ - INFO - 📋 Всего найдено элементов: 244
+2025-09-10 14:28:16,574 - __main__ - INFO - ✅ URL https://t.me/s/dromru дал 10 постов
+2025-09-10 14:28:18,721 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:28:18,722 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/avito_auto
+2025-09-10 14:28:19,186 - __main__ - INFO - 📄 Получено HTML: 9592 символов
+2025-09-10 14:28:19,190 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:19,190 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:28:19,190 - __main__ - WARNING - ⚠️ URL https://t.me/s/avito_auto не дал постов
+2025-09-10 14:28:19,190 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/avito_auto
+2025-09-10 14:28:19,307 - __main__ - INFO - 📄 Получено HTML: 9592 символов
+2025-09-10 14:28:19,311 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:19,312 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:28:19,312 - __main__ - WARNING - ⚠️ URL https://t.me/avito_auto не дал постов
+2025-09-10 14:28:19,312 - __main__ - INFO - 🔍 Пробуем URL: https://web.telegram.org/k/#avito_auto
+2025-09-10 14:28:19,555 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:19,653 - __main__ - INFO - 📄 Получено HTML: 15320 символов
+2025-09-10 14:28:19,659 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:19,660 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:28:19,660 - __main__ - WARNING - ⚠️ URL https://web.telegram.org/k/#avito_auto не дал постов
+2025-09-10 14:28:21,798 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:28:21,799 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/s/carsale_ru
+2025-09-10 14:28:22,263 - __main__ - INFO - 📄 Получено HTML: 9592 символов
+2025-09-10 14:28:22,267 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:22,268 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:28:22,268 - __main__ - WARNING - ⚠️ URL https://t.me/s/carsale_ru не дал постов
+2025-09-10 14:28:22,268 - __main__ - INFO - 🔍 Пробуем URL: https://t.me/carsale_ru
+2025-09-10 14:28:22,385 - __main__ - INFO - 📄 Получено HTML: 9592 символов
+2025-09-10 14:28:22,389 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:22,389 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:28:22,389 - __main__ - WARNING - ⚠️ URL https://t.me/carsale_ru не дал постов
+2025-09-10 14:28:22,390 - __main__ - INFO - 🔍 Пробуем URL: https://web.telegram.org/k/#carsale_ru
+2025-09-10 14:28:22,730 - __main__ - INFO - 📄 Получено HTML: 15320 символов
+2025-09-10 14:28:22,737 - __main__ - WARNING - ⚠️ Обычные селекторы не сработали, пробуем поиск по тексту
+2025-09-10 14:28:22,737 - __main__ - INFO - 📋 Всего найдено элементов: 0
+2025-09-10 14:28:22,737 - __main__ - WARNING - ⚠️ URL https://web.telegram.org/k/#carsale_ru не дал постов
+2025-09-10 14:28:24,881 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:28:29,669 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:31,654 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:32,052 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:28:32,287 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:28:36,902 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:37,116 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:28:43,367 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:43,731 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:28:43,902 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 14:28:47,822 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:47,951 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 14:28:55,099 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:28:55,490 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 14:29:05,214 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:29:15,328 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:29:25,442 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:29:35,557 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:29:45,671 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:29:55,786 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:30:05,900 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:30:16,015 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:30:26,130 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 14:30:36,244 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"

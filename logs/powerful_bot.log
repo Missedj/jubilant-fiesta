@@ -1,0 +1,171 @@
+2025-09-10 15:08:45,004 - __main__ - INFO - 🚀 Powerful Scraper Bot готов к работе
+2025-09-10 15:08:45,048 - __main__ - INFO - 🚀 POWERFUL Scraper Bot запущен и готов к мега сканированию!
+2025-09-10 15:08:45,397 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getMe "HTTP/1.1 200 OK"
+2025-09-10 15:08:45,511 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/deleteWebhook "HTTP/1.1 200 OK"
+2025-09-10 15:08:45,512 - telegram.ext.Application - INFO - Application started
+2025-09-10 15:08:52,113 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:08:52,526 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 15:08:56,533 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:08:56,671 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 15:08:56,672 - __main__ - INFO - 🎯 ЦЕЛЬ: получить 200 постов из @vlad_truck
+2025-09-10 15:08:56,672 - __main__ - INFO - 📄 Страница 1: https://t.me/s/vlad_truck
+2025-09-10 15:08:57,283 - __main__ - INFO - 🔍 Найдено элементов для анализа: 154
+2025-09-10 15:08:57,317 - __main__ - INFO - 📝 Страница 1: +8 постов (всего: 8)
+2025-09-10 15:09:00,403 - __main__ - INFO - 📄 Страница 2: https://t.me/s/vlad_truck?before=16468
+2025-09-10 15:09:00,773 - __main__ - INFO - 🔍 Найдено элементов для анализа: 182
+2025-09-10 15:09:00,814 - __main__ - INFO - 📝 Страница 2: +10 постов (всего: 18)
+2025-09-10 15:09:02,860 - __main__ - INFO - 📄 Страница 3: https://t.me/s/vlad_truck?before=16440
+2025-09-10 15:09:03,232 - __main__ - INFO - 🔍 Найдено элементов для анализа: 180
+2025-09-10 15:09:03,268 - __main__ - INFO - 📝 Страница 3: +13 постов (всего: 31)
+2025-09-10 15:09:06,357 - __main__ - INFO - 📄 Страница 4: https://t.me/s/vlad_truck?before=16414
+2025-09-10 15:09:06,650 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:09:06,724 - __main__ - INFO - 🔍 Найдено элементов для анализа: 180
+2025-09-10 15:09:06,760 - __main__ - INFO - 📝 Страница 4: +8 постов (всего: 39)
+2025-09-10 15:09:09,747 - __main__ - INFO - 📄 Страница 5: https://t.me/s/vlad_truck?before=16389
+2025-09-10 15:09:10,089 - __main__ - INFO - 🔍 Найдено элементов для анализа: 158
+2025-09-10 15:09:10,125 - __main__ - INFO - 📝 Страница 5: +7 постов (всего: 46)
+2025-09-10 15:09:13,465 - __main__ - INFO - 📄 Страница 6: https://t.me/s/vlad_truck?before=16362
+2025-09-10 15:09:13,991 - __main__ - INFO - 🔍 Найдено элементов для анализа: 207
+2025-09-10 15:09:14,037 - __main__ - INFO - 📝 Страница 6: +13 постов (всего: 59)
+2025-09-10 15:09:16,764 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:09:16,774 - __main__ - INFO - 📄 Страница 7: https://t.me/s/vlad_truck?before=16335
+2025-09-10 15:09:17,276 - __main__ - INFO - 🔍 Найдено элементов для анализа: 286
+2025-09-10 15:09:17,340 - __main__ - INFO - 📝 Страница 7: +15 постов (всего: 74)
+2025-09-10 15:09:20,445 - __main__ - INFO - 📄 Страница 8: https://t.me/s/vlad_truck?before=16312
+2025-09-10 15:09:20,882 - __main__ - INFO - 🔍 Найдено элементов для анализа: 141
+2025-09-10 15:09:20,912 - __main__ - INFO - 📝 Страница 8: +10 постов (всего: 84)
+2025-09-10 15:09:24,496 - __main__ - INFO - 📄 Страница 9: https://t.me/s/vlad_truck?before=16292
+2025-09-10 15:09:24,965 - __main__ - INFO - 🔍 Найдено элементов для анализа: 180
+2025-09-10 15:09:25,005 - __main__ - INFO - 📝 Страница 9: +9 постов (всего: 93)
+2025-09-10 15:09:26,880 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:09:29,369 - __main__ - INFO - 📄 Страница 10: https://t.me/s/vlad_truck?before=16268
+2025-09-10 15:09:29,817 - __main__ - INFO - 🔍 Найдено элементов для анализа: 137
+2025-09-10 15:09:29,845 - __main__ - INFO - 📝 Страница 10: +7 постов (всего: 100)
+2025-09-10 15:09:34,313 - __main__ - INFO - 📄 Страница 11: https://t.me/s/vlad_truck?before=16248
+2025-09-10 15:09:34,790 - __main__ - INFO - 🔍 Найдено элементов для анализа: 146
+2025-09-10 15:09:34,818 - __main__ - INFO - 📝 Страница 11: +6 постов (всего: 106)
+2025-09-10 15:09:37,007 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:09:37,288 - __main__ - INFO - 📄 Страница 12: https://t.me/s/vlad_truck?before=16224
+2025-09-10 15:09:37,790 - __main__ - INFO - 🔍 Найдено элементов для анализа: 235
+2025-09-10 15:09:37,839 - __main__ - INFO - 📝 Страница 12: +18 постов (всего: 124)
+2025-09-10 15:09:41,120 - __main__ - INFO - 📄 Страница 13: https://t.me/s/vlad_truck?before=16186
+2025-09-10 15:09:41,559 - __main__ - INFO - 🔍 Найдено элементов для анализа: 145
+2025-09-10 15:09:41,589 - __main__ - INFO - 📝 Страница 13: +6 постов (всего: 130)
+2025-09-10 15:09:45,344 - __main__ - INFO - 📄 Страница 14: https://t.me/s/vlad_truck?before=16154
+2025-09-10 15:09:45,832 - __main__ - INFO - 🔍 Найдено элементов для анализа: 194
+2025-09-10 15:09:45,871 - __main__ - INFO - 📝 Страница 14: +16 постов (всего: 146)
+2025-09-10 15:09:47,123 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:09:48,123 - __main__ - INFO - 📄 Страница 15: https://t.me/s/vlad_truck?before=16129
+2025-09-10 15:09:48,566 - __main__ - INFO - 🔍 Найдено элементов для анализа: 162
+2025-09-10 15:09:48,598 - __main__ - INFO - 📝 Страница 15: +11 постов (всего: 157)
+2025-09-10 15:09:51,141 - __main__ - INFO - 📄 Страница 16: https://t.me/s/vlad_truck?before=16102
+2025-09-10 15:09:51,627 - __main__ - INFO - 🔍 Найдено элементов для анализа: 149
+2025-09-10 15:09:51,661 - __main__ - INFO - 📝 Страница 16: +5 постов (всего: 162)
+2025-09-10 15:09:56,314 - __main__ - INFO - 📄 Страница 17: https://t.me/s/vlad_truck?before=16076
+2025-09-10 15:09:56,754 - __main__ - INFO - 🔍 Найдено элементов для анализа: 122
+2025-09-10 15:09:56,780 - __main__ - INFO - 📝 Страница 17: +4 постов (всего: 166)
+2025-09-10 15:09:57,239 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:10:00,791 - __main__ - INFO - 📄 Страница 18: https://t.me/s/vlad_truck?before=16052
+2025-09-10 15:10:01,262 - __main__ - INFO - 🔍 Найдено элементов для анализа: 126
+2025-09-10 15:10:01,289 - __main__ - INFO - 📝 Страница 18: +3 постов (всего: 169)
+2025-09-10 15:10:04,851 - __main__ - INFO - 📄 Страница 19: https://t.me/s/vlad_truck?before=16026
+2025-09-10 15:10:05,338 - __main__ - INFO - 🔍 Найдено элементов для анализа: 126
+2025-09-10 15:10:05,364 - __main__ - INFO - 📝 Страница 19: +2 постов (всего: 171)
+2025-09-10 15:10:07,356 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:10:08,672 - __main__ - INFO - 📄 Страница 20: https://t.me/s/vlad_truck?before=16000
+2025-09-10 15:10:09,154 - __main__ - INFO - 🔍 Найдено элементов для анализа: 181
+2025-09-10 15:10:09,190 - __main__ - INFO - 📝 Страница 20: +8 постов (всего: 179)
+2025-09-10 15:10:11,819 - __main__ - INFO - 📊 Метод 1 (пагинация): 179 постов
+2025-09-10 15:10:11,820 - __main__ - INFO - ✅ ИТОГО уникальных постов: 110 из цели 200
+2025-09-10 15:10:12,214 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 15:10:12,379 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 15:10:12,596 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 15:10:12,766 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 15:10:17,471 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:10:27,586 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:10:37,702 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:10:47,835 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:10:57,960 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:11:04,934 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:11:05,335 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-10 15:11:05,468 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/editMessageText "HTTP/1.1 200 OK"
+2025-09-10 15:11:08,798 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:11:08,959 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/sendMessage "HTTP/1.1 200 OK"
+2025-09-10 15:11:18,921 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:11:29,036 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:11:39,151 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:11:49,267 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:11:59,381 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:12:09,497 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:12:19,612 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:12:29,728 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:12:39,843 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:12:49,959 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:13:00,076 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:13:10,191 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:13:20,305 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:13:30,422 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:13:40,537 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:13:50,652 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:14:00,768 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:14:10,883 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:14:21,002 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:14:31,115 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:14:41,231 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:14:51,346 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:15:01,463 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:15:11,586 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:15:21,705 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:15:31,822 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:15:41,937 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:15:52,055 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:16:02,171 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:16:12,286 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:16:22,402 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:16:32,517 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:16:42,631 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:16:52,747 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:17:02,862 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:17:12,976 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:17:23,092 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:17:33,207 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:17:43,332 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:17:53,449 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:18:03,566 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:18:13,680 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:18:23,794 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:18:33,910 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:18:44,025 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:18:54,141 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:19:04,256 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:19:14,372 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:19:24,488 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:19:34,601 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:19:44,716 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:19:54,831 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:20:04,948 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:20:15,063 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:20:25,178 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:20:35,293 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:20:45,408 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:20:55,522 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:21:05,636 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:21:15,753 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:21:25,869 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:21:35,984 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:21:46,098 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:21:56,230 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:22:06,347 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:22:16,461 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:22:26,575 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:22:36,691 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:22:46,819 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:22:56,936 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:23:07,050 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:23:17,169 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:23:27,286 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:23:37,401 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:23:47,516 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:23:57,631 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:24:07,746 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
+2025-09-10 15:24:17,862 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8071171626:AAFTzcN70C6kRWYC7HTKrTqMQ6lS3QfYgo4/getUpdates "HTTP/1.1 200 OK"
